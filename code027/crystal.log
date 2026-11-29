@@ -1,0 +1,8 @@
+kagome, closed walks with 2 loops per vertex, k=1..9: [2, 8, 36, 172, 852, 4328, 22416, 117948, 628884]
+  half of them: [1.0, 4.0, 18.0, 86.0, 426.0, 2164.0, 11208.0, 58974.0, 314442.0]
+  Bloch integral of Tr((Z^*Z)^k)/N, halved: [1.0, 4.0, 18.0, 86.0, 426.0, 2164.0, 11208.0, 58974.0, 314442.0]
+  direct c_k for a random generic F_2 x_Q F_3, k=1..4: [1, 4, 18, 86]
+pyrochlore, closed walks with 2 loops per vertex, k=1..7: [2, 10, 56, 334, 2072, 13216, 86144]
+  half of them: [1.0, 5.0, 28.0, 167.0, 1036.0, 6608.0, 43072.0]
+  Bloch integral of Tr((Z^*Z)^k)/N, halved: [1.0, 5.0, 28.0, 167.0, 1036.0, 6608.0, 43072.0]
+  direct c_k for a random generic F_2 x_Q F_4, k=1..3: [1, 5, 28]

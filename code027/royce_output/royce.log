@@ -1,0 +1,15 @@
+royce: complex Hadamard matrices of prime order, from random starting points, p = 7, 11, 13, 17
+      0.0m N=7 class 1: defect 0, dim P_2 2 (T_2 2), dim P_3 5, next eigenvalues 0.412343 0.544984, block sizes [], zeros of S 0, near zeros 0
+      0.0m N=7 class 2: defect 2, dim P_2 2 (T_2 2), dim P_3 5, next eigenvalues 0.352770 0.570179, block sizes [], zeros of S 0, near zeros 0
+      0.0m N=7 class 9: defect 3, dim P_2 2 (T_2 2), dim P_3 5, next eigenvalues 0.352770 0.570179, block sizes [], zeros of S 0, near zeros 0
+      0.0m N=7 class 11: defect 0, dim P_2 7 (T_2 7), dim P_3 49, next eigenvalues 0.000000 0.000000, block sizes [], zeros of S 672, near zeros 0
+      0.2m N=7 class 91: defect 1, dim P_2 2 (T_2 2), dim P_3 5, next eigenvalues 0.352770 0.560143, block sizes [], zeros of S 0, near zeros 0
+   10.0m N=7: 10221 runs, 10160 solutions, 2934 classes, by (dim P_2 from the orbitals, dim P_2 from T_2, dim P_3, blocks): {"(2, 2, 5, 'none')": 2933, "(7, 7, 49, 'none')": 1}, outside: 0
+     10.0m N=11 class 1: defect 0, dim P_2 2 (T_2 2), dim P_3 5, next eigenvalues 0.391809 0.391809, block sizes [], zeros of S 0, near zeros 0
+     23.9m N=11 class 1578: defect 1, dim P_2 2 (T_2 2), dim P_3 5, next eigenvalues 0.276909 0.371550, block sizes [], zeros of S 0, near zeros 0
+   40.0m N=11: 4998 runs, 3912 solutions, 3074 classes, by (dim P_2 from the orbitals, dim P_2 from T_2, dim P_3, blocks): {"(2, 2, 5, 'none')": 3074}, outside: 0
+     40.0m N=13 class 1: defect 0, dim P_2 2 (T_2 2), dim P_3 5, next eigenvalues 0.314519 0.314519, block sizes [], zeros of S 0, near zeros 0
+   75.0m N=13: 1499 runs, 1138 solutions, 1138 classes, by (dim P_2 from the orbitals, dim P_2 from T_2, dim P_3, blocks): {"(2, 2, 5, 'none')": 1138}, outside: 0
+     75.3m N=17 class 1: defect 0, dim P_2 2 (T_2 2), dim P_3 5, next eigenvalues 0.246788 0.246788, block sizes [], zeros of S 0, near zeros 0
+  110.2m N=17: 190 runs, 119 solutions, 119 classes, by (dim P_2 from the orbitals, dim P_2 from T_2, dim P_3, blocks): {"(2, 2, 5, 'none')": 119}, outside: 0
+  110.2m finished

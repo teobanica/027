@@ -1,0 +1,12 @@
+BF_6: Hadamard error 8.9e-16
+eigenvalues |lambda_k|^2: [6. 6. 6. 6. 6. 6.]
+Fourier form of the profile, max error 2.6e-14
+level 2: blocks versus the full T_k, max error 1.7e-15
+level 3: blocks versus the full T_k, max error 2.1e-15
+level 4: blocks versus the full T_k, max error 3.1e-15
+norms of the blocks Phi_k^(c), c=0,...,5:
+k=2 0.27897483 0.63349785 0.51413805 0.30940108 0.51413805 0.63349785   max 0.63349785  0s
+k=3 0.40192379 0.63349785 0.51413805 0.50951968 0.51413805 0.63349785   max 0.63349785  0s
+k=4 0.66083737 0.66666049 0.66619430 0.59733870 0.66619430 0.66666049   max 0.66666049  1s
+k=5 0.66083737 0.66666049 0.66619430 0.59733870 0.66619430 0.66666049   max 0.66666049  2s
+k=6 0.66515597 0.66666049 0.66619430 0.66163448 0.66619430 0.66666049   max 0.66666049  6s

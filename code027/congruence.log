@@ -1,0 +1,29 @@
+(1) congruences for the restricted profile
+Paley 12: S/4 = 1+D mod 2 on all restricted pairs: True
+Paley 20: S/4 = 1+D mod 2 on all restricted pairs: True
+Haagerup: S/2 = 1+D modulo 1-i on all restricted pairs: True
+Tao: S/3 = -m(1-E) modulo 1-w on all restricted pairs: True
+Petrescu: S = -1+D modulo 1+e^(i pi/3) on all restricted pairs: True
+Paley 24: on the disjoint pairs, S/8 is even 145728 times and odd 109296 times
+(2) cyclic coordinates: dim F_n, Tr(rho|F_n), dim W_n, Tr(rho|W_n)
+Haagerup  q= 6 n=2  dim F_n=   2 (Cat_n=  2)  Tr(rho|F_n)=  2.0000+0.0000i  dim W_n=  0  Tr(rho|W_n)=  0.0000  |Tr|<=q: True
+Haagerup  q= 6 n=3  dim F_n=   5 (Cat_n=  5)  Tr(rho|F_n)=  2.0000-0.0000i  dim W_n=  0  Tr(rho|W_n)=  0.0000  |Tr|<=q: True  Tr(rho|F_3)=2+Tr(rho|W_3): True
+Haagerup  q= 6 n=4  dim F_n=  14 (Cat_n= 14)  Tr(rho|F_n)=  2.0000+0.0000i  dim W_n=  0  Tr(rho|W_n)=  0.0000  |Tr|<=q: True
+Tao       q= 6 n=2  dim F_n=   2 (Cat_n=  2)  Tr(rho|F_n)=  2.0000+0.0000i  dim W_n=  0  Tr(rho|W_n)=  0.0000  |Tr|<=q: True
+Tao       q= 6 n=3  dim F_n=   5 (Cat_n=  5)  Tr(rho|F_n)=  2.0000+0.0000i  dim W_n=  0  Tr(rho|W_n)=  0.0000  |Tr|<=q: True  Tr(rho|F_3)=2+Tr(rho|W_3): True
+Tao       q= 6 n=4  dim F_n=  14 (Cat_n= 14)  Tr(rho|F_n)=  2.0000+0.0000i  dim W_n=  0  Tr(rho|W_n)=  0.0000  |Tr|<=q: True
+Petrescu  q= 7 n=2  dim F_n=   2 (Cat_n=  2)  Tr(rho|F_n)=  2.0000-0.0000i  dim W_n=  0  Tr(rho|W_n)=  0.0000  |Tr|<=q: True
+Petrescu  q= 7 n=3  dim F_n=   5 (Cat_n=  5)  Tr(rho|F_n)=  2.0000-0.0000i  dim W_n=  0  Tr(rho|W_n)=  0.0000  |Tr|<=q: True  Tr(rho|F_3)=2+Tr(rho|W_3): True
+Paley 12  q=12 n=2  dim F_n=   2 (Cat_n=  2)  Tr(rho|F_n)=  2.0000+0.0000i  dim W_n=  0  Tr(rho|W_n)=  0.0000  |Tr|<=q: True
+Paley 12  q=12 n=3  dim F_n=   5 (Cat_n=  5)  Tr(rho|F_n)=  2.0000+0.0000i  dim W_n=  0  Tr(rho|W_n)=  0.0000  |Tr|<=q: True  Tr(rho|F_3)=2+Tr(rho|W_3): True
+F_6       q= 6 n=2  dim F_n=   6 (Cat_n=  2)  Tr(rho|F_n)=  2.0000+0.0000i  dim W_n=  4  Tr(rho|W_n)= -0.0000  |Tr|<=q: True
+F_6       q= 6 n=3  dim F_n=  36 (Cat_n=  5)  Tr(rho|F_n)=  3.0000-0.0000i  dim W_n=  7  Tr(rho|W_n)=  1.0000  |Tr|<=q: True  Tr(rho|F_3)=2+Tr(rho|W_3): True
+F_6       q= 6 n=4  dim F_n= 216 (Cat_n= 14)  Tr(rho|F_n)=  2.0000+0.0000i  dim W_n= 34  Tr(rho|W_n)=  0.0000  |Tr|<=q: True
+W_8       q= 8 n=2  dim F_n=   8 (Cat_n=  2)  Tr(rho|F_n)=  8.0000+0.0000i  dim W_n=  6  Tr(rho|W_n)=  6.0000  |Tr|<=q: True
+W_8       q= 8 n=3  dim F_n=  64 (Cat_n=  5)  Tr(rho|F_n)=  1.0000+0.0000i  dim W_n= 23  Tr(rho|W_n)= -1.0000  |Tr|<=q: True  Tr(rho|F_3)=2+Tr(rho|W_3): True
+(3) annular multiplicities from the rooted law, for the Fourier matrices
+F_6 n=2  (q_n(q)+2(q-1)(-1)^n)/q = 4  dim W_n = 4  agree: True
+F_6 n=3  (q_n(q)+2(q-1)(-1)^n)/q = 7  dim W_n = 7  agree: True
+F_6 n=4  (q_n(q)+2(q-1)(-1)^n)/q = 34  dim W_n = 34  agree: True
+W_8 n=2  (q_n(q)+2(q-1)(-1)^n)/q = 6  dim W_n = 6  agree: True
+W_8 n=3  (q_n(q)+2(q-1)(-1)^n)/q = 23  dim W_n = 23  agree: True

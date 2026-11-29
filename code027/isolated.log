@@ -1,0 +1,15 @@
+p=7: modulo l=29, with sqrt(-7)->14, z->10, w->16 of order 7, nullities of the blocks 1 (t=0) and [2] (t>0), total 13=2p-1, so the defect is 0
+p=11: modulo l=23, with sqrt(-11)->9, z->16, w->2 of order 11, nullities of the blocks 1 (t=0) and [2] (t>0), total 21=2p-1, so the defect is 0
+p=19: modulo l=191, with sqrt(-19)->73, z->121, w->52 of order 19, nullities of the blocks 1 (t=0) and [2] (t>0), total 37=2p-1, so the defect is 0
+p=23: modulo l=47, with sqrt(-23)->20, z->36, w->25 of order 23, nullities of the blocks 1 (t=0) and [2] (t>0), total 45=2p-1, so the defect is 0
+p=31: modulo l=311, with sqrt(-31)->88, z->24, w->260 of order 31, nullities of the blocks 1 (t=0) and [2] (t>0), total 61=2p-1, so the defect is 0
+p=43: modulo l=173, with sqrt(-43)->86, z->58, w->16 of order 43, nullities of the blocks 1 (t=0) and [2] (t>0), total 85=2p-1, so the defect is 0
+p=47: modulo l=283, with sqrt(-47)->50, z->178, w->163 of order 47, nullities of the blocks 1 (t=0) and [2] (t>0), total 93=2p-1, so the defect is 0
+p=59: modulo l=709, with sqrt(-59)->190, z->29, w->551 of order 59, nullities of the blocks 1 (t=0) and [2] (t>0), total 117=2p-1, so the defect is 0
+p=67: modulo l=269, with sqrt(-67)->134, z->90, w->16 of order 67, nullities of the blocks 1 (t=0) and [2] (t>0), total 133=2p-1, so the defect is 0
+p=71: modulo l=569, with sqrt(-71)->92, z->49, w->302 of order 71, nullities of the blocks 1 (t=0) and [2] (t>0), total 141=2p-1, so the defect is 0
+p=79: modulo l=317, with sqrt(-79)->158, z->106, w->16 of order 79, nullities of the blocks 1 (t=0) and [2] (t>0), total 157=2p-1, so the defect is 0
+p=83: modulo l=167, with sqrt(-83)->77, z->144, w->25 of order 83, nullities of the blocks 1 (t=0) and [2] (t>0), total 165=2p-1, so the defect is 0
+p=103: modulo l=619, with sqrt(-103)->99, z->239, w->64 of order 103, nullities of the blocks 1 (t=0) and [2] (t>0), total 205=2p-1, so the defect is 0
+p=107: modulo l=643, with sqrt(-107)->243, z->456, w->96 of order 107, nullities of the blocks 1 (t=0) and [2] (t>0), total 213=2p-1, so the defect is 0
+p=127: modulo l=509, with sqrt(-127)->254, z->170, w->16 of order 127, nullities of the blocks 1 (t=0) and [2] (t>0), total 253=2p-1, so the defect is 0

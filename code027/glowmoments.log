@@ -1,0 +1,18 @@
+F_1: E|Omega|^2,4,6 universal: True, E|Omega|^8 = 1, R_2 = 1
+F_2: E|Omega|^2,4,6 universal: True, E|Omega|^8 = 676, R_2 = 16
+F_3: E|Omega|^2,4,6 universal: True, E|Omega|^8 = 32805, R_2 = 27
+F_4: E|Omega|^2,4,6 universal: True, E|Omega|^8 = 453136, R_2 = 128
+F_5: E|Omega|^2,4,6 universal: True, E|Omega|^8 = 3328225, R_2 = 125
+F_6: E|Omega|^2,4,6 universal: True, E|Omega|^8 = 16640964, R_2 = 432
+F_7: E|Omega|^2,4,6 universal: True, E|Omega|^8 = 63910357, R_2 = 343
+F_8: E|Omega|^2,4,6 universal: True, E|Omega|^8 = 202985536, R_2 = 1024
+F_9: E|Omega|^2,4,6 universal: True, E|Omega|^8 = 558385569, R_2 = 729
+F_10: E|Omega|^2,4,6 universal: True, E|Omega|^8 = 1373104900, R_2 = 2000
+F_11: E|Omega|^2,4,6 universal: True, E|Omega|^8 = 3085884901, R_2 = 1331
+V(N) from F_1,...,F_9: ['0', '0', '1089', '-2580', '2434', '-1368', '528', '-144', '24'] agrees with the paper: True
+checks at N = 10, 11: True
+Haagerup: E|Omega|^2,4,6 universal: True, R_2 = 336, E|Omega|^8 = V(N)+18R_2: True
+Tao: E|Omega|^2,4,6 universal: True, R_2 = 216, E|Omega|^8 = V(N)+18R_2: True
+Walsh W_8: E|Omega|^2,4,6 universal: True, R_2 = 4096, E|Omega|^8 = V(N)+18R_2: True
+H(q), q=1: R_2 = 432, E|Omega|^(2m), m=1..8: [36, 2196, 175536, 16640964, 1775961936, 206805586896, 25748211773376, 3380149012050756]
+H(q), q=i: R_2 = 432, E|Omega|^(2m), m=1..8: [36, 2196, 175536, 16640964, 1775961936, 206805586896, 25748211773376, 3380146268677956]

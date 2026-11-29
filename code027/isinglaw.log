@@ -1,0 +1,10 @@
+had16_0: 8 distinct lists |Hb|
+had16_1: 10 distinct lists |Hb|
+had16_2: 10 distinct lists |Hb|
+had16_3: 9 distinct lists |Hb|
+had16_4: 9 distinct lists |Hb|
+had20_0: 15 distinct lists |Hb|
+had20_1: 15 distinct lists |Hb|
+had20_2: 15 distinct lists |Hb|
+order 16: matrices with the same real glow: [['had16_0'], ['had16_1'], ['had16_2'], ['had16_3', 'had16_4']]
+order 20: matrices with the same real glow: [['had20_0', 'had20_1', 'had20_2']]

@@ -1,0 +1,33 @@
+N, then: classes, dim P_2 = 2 (zero-free), near-degenerate, dim P_2 > 2 with block sizes, max norm of the blocks c=0
+ 6:   1 classes,   1 (  0),  0 near-degenerate, none, 0.6608
+ 7:   2 classes,   2 (  2),  0 near-degenerate, none, 0.5467
+ 8:   4 classes,   3 (  1),  0 near-degenerate, 6:[2, 4], 0.4998
+ 9:   2 classes,   2 (  2),  0 near-degenerate, none, 0.4216
+10:   8 classes,   8 (  4),  0 near-degenerate, none, 0.4787
+11:  12 classes,  12 ( 12),  0 near-degenerate, none, 0.7050
+12:  23 classes,  16 (  1),  0 near-degenerate, 5:[2, 6], 5:[2, 6], 5:[2, 6], 5:[2, 6], 5:[2, 6], 5:[2, 6], 9:[2, 3, 4, 6], 0.7610
+13:  16 classes,  16 ( 16),  0 near-degenerate, none, 0.4629
+14:  18 classes,  18 ( 15),  0 near-degenerate, none, 0.5382
+15:  43 classes,  43 ( 42),  0 near-degenerate, none, 0.8364
+16:  32 classes,  26 ( 23),  0 near-degenerate, 7:[2, 4, 8], 7:[2, 4, 8], 7:[2, 4, 8], 7:[2, 4, 8], 7:[2, 4, 8], 7:[2, 4, 8], 0.6348
+17:  33 classes,  33 ( 33),  0 near-degenerate, none, 0.4649
+18:  28 classes,  28 ( 28),  0 near-degenerate, none, 0.8086
+19:  43 classes,  43 ( 43),  0 near-degenerate, none, 0.6098
+20:  51 classes,  41 ( 37),  0 near-degenerate, 5:[2, 10], 5:[2, 10], 5:[2, 10], 5:[2, 10], 5:[2, 10], 7:[2, 10], 7:[2, 10], 7:[2, 10], 15:[2, 4, 5, 10], 15:[2, 4, 5, 10], 0.4754
+21:  60 classes,  60 ( 60),  0 near-degenerate, none, 0.8527
+22:  29 classes,  29 ( 26),  0 near-degenerate, none, 0.4271
+23:  19 classes,  19 ( 19),  0 near-degenerate, none, 0.3989
+24:  39 classes,  36 ( 36),  0 near-degenerate, 10:[2, 4, 6, 12], 18:many orbitals, 18:many orbitals, 0.9739
+25:   7 classes,   7 (  7),  0 near-degenerate, none, 0.4791
+26:  31 classes,  31 ( 30),  0 near-degenerate, none, 0.6419
+27:   0 classes,   0 (  0),  0 near-degenerate, none, 0.0000
+28:  30 classes,  11 (  7),  0 near-degenerate, 4:[2, 14], 4:[2, 14], 4:[2, 14], 4:[2, 14], 4:[2, 14], 4:[2, 14], 4:[2, 14], 4:[2, 14], 4:[2, 14], 4:[2, 14], 4:[2, 14], 4:[2, 14], 4:[2, 14], 4:[2, 14], 4:[2, 14], 5:[2, 14], 6:[2, 4, 7, 14], 21:many orbitals, 21:many orbitals, 0.6899
+29:  22 classes,  22 ( 22),  0 near-degenerate, none, 0.3688
+30:   9 classes,   9 (  9),  0 near-degenerate, none, 0.8802
+31:  39 classes,  39 ( 39),  0 near-degenerate, none, 0.7667
+32:   0 classes,   0 (  0),  0 near-degenerate, none, 0.0000
+2-valued matrices of the quadratic residues: defect, and smallest nonzero singular value
+  p=67: defect 0, smallest nonzero singular value 2.240e-02
+  p=71: defect 0, smallest nonzero singular value 1.571e-10
+  p=79: defect 0, smallest nonzero singular value 1.844e-02
+  p=83: defect 0, smallest nonzero singular value 2.137e-02

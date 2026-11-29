@@ -1,0 +1,39 @@
+p=13
+  s=+1: c=-0.383795940, rows orthogonal: True, q=3: a=-1 mod P, reduction to 2I-J, p=13=4 mod 3, matches ali.py: True (classes of index 2 found by ali.py: 2)
+  s=-1: c=0.217129273, rows orthogonal: True, q=3: a=-1 mod P, reduction to 2I-J, p=13=4 mod 3, matches ali.py: True (classes of index 2 found by ali.py: 2)
+p=17
+  s=+1: c=-0.320194102, rows orthogonal: True, q=13: a=-1 mod P, reduction to 2I-J, p=17=4 mod 13, matches ali.py: True (classes of index 2 found by ali.py: 2)
+  s=-1: c=0.195194102, rows orthogonal: True, q=13: a=-1 mod P, reduction to 2I-J, p=17=4 mod 13, matches ali.py: True (classes of index 2 found by ali.py: 2)
+p=29
+  s=+1: c=-0.228041600, rows orthogonal: True, q=5: a=-1 mod P, reduction to 2I-J, p=29=4 mod 5, matches ali.py: True (classes of index 2 found by ali.py: 2)
+  s=-1: c=0.156613029, rows orthogonal: True, q=5: a=-1 mod P, reduction to 2I-J, p=29=4 mod 5, matches ali.py: True (classes of index 2 found by ali.py: 2)
+p=37
+  s=+1: c=-0.196743404, rows orthogonal: True, q=3: a=-1 mod P, reduction to 2I-J, p=37=4 mod 3; q=11: a=-1 mod P, reduction to 2I-J, p=37=4 mod 11, matches ali.py: True (classes of index 2 found by ali.py: 2)
+  s=-1: c=0.141187848, rows orthogonal: True, q=3: a=-1 mod P, reduction to 2I-J, p=37=4 mod 3; q=11: a=-1 mod P, reduction to 2I-J, p=37=4 mod 11, matches ali.py: True (classes of index 2 found by ali.py: 2)
+p=41
+  s=+1: c=-0.185078106, rows orthogonal: True, q=37: a=-1 mod P, reduction to 2I-J, p=41=4 mod 37, matches ali.py: True (classes of index 2 found by ali.py: 2)
+  s=-1: c=0.135078106, rows orthogonal: True, q=37: a=-1 mod P, reduction to 2I-J, p=41=4 mod 37, matches ali.py: True (classes of index 2 found by ali.py: 2)
+p=53
+  s=+1: c=-0.159232882, rows orthogonal: True, q=7: a=-1 mod P, reduction to 2I-J, p=53=4 mod 7, matches ali.py: True (classes of index 2 found by ali.py: 2)
+  s=-1: c=0.120771344, rows orthogonal: True, q=7: a=-1 mod P, reduction to 2I-J, p=53=4 mod 7, matches ali.py: True (classes of index 2 found by ali.py: 2)
+p=61
+  s=+1: c=-0.146837495, rows orthogonal: True, q=3: a=-1 mod P, reduction to 2I-J, p=61=4 mod 3; q=19: a=-1 mod P, reduction to 2I-J, p=61=4 mod 19, matches ali.py: True (classes of index 2 found by ali.py: 2)
+  s=-1: c=0.113504161, rows orthogonal: True, q=3: a=-1 mod P, reduction to 2I-J, p=61=4 mod 3; q=19: a=-1 mod P, reduction to 2I-J, p=61=4 mod 19, matches ali.py: True (classes of index 2 found by ali.py: 2)
+p=73
+  s=+1: c=-0.132555608, rows orthogonal: True, q=3: a=-1 mod P, reduction to 2I-J, p=73=4 mod 3; q=23: a=-1 mod P, reduction to 2I-J, p=73=4 mod 23, matches ali.py: True (classes of index 2 found by ali.py: 2)
+  s=-1: c=0.104777830, rows orthogonal: True, q=3: a=-1 mod P, reduction to 2I-J, p=73=4 mod 3; q=23: a=-1 mod P, reduction to 2I-J, p=73=4 mod 23, matches ali.py: True (classes of index 2 found by ali.py: 2)
+p=89
+  s=+1: c=-0.118567967, rows orthogonal: True, q=5: a=-1 mod P, reduction to 2I-J, p=89=4 mod 5; q=17: a=-1 mod P, reduction to 2I-J, p=89=4 mod 17, matches ali.py: True (classes of index 2 found by ali.py: 2)
+  s=-1: c=0.095840695, rows orthogonal: True, q=5: a=-1 mod P, reduction to 2I-J, p=89=4 mod 5; q=17: a=-1 mod P, reduction to 2I-J, p=89=4 mod 17, matches ali.py: True (classes of index 2 found by ali.py: 2)
+p=97
+  s=+1: c=-0.113008935, rows orthogonal: True, q=3: a=-1 mod P, reduction to 2I-J, p=97=4 mod 3; q=31: a=-1 mod P, reduction to 2I-J, p=97=4 mod 31, matches ali.py: True (classes of index 2 found by ali.py: 2)
+  s=-1: c=0.092175602, rows orthogonal: True, q=3: a=-1 mod P, reduction to 2I-J, p=97=4 mod 3; q=31: a=-1 mod P, reduction to 2I-J, p=97=4 mod 31, matches ali.py: True (classes of index 2 found by ali.py: 2)
+p=101
+  s=+1: c=-0.110498756, rows orthogonal: True, q=97: a=-1 mod P, reduction to 2I-J, p=101=4 mod 97, matches ali.py: True (classes of index 2 found by ali.py: 2)
+  s=-1: c=0.090498756, rows orthogonal: True, q=97: a=-1 mod P, reduction to 2I-J, p=101=4 mod 97, matches ali.py: True (classes of index 2 found by ali.py: 2)
+p=109
+  s=+1: c=-0.105928764, rows orthogonal: True, q=3: a=-1 mod P, reduction to 2I-J, p=109=4 mod 3; q=5: a=-1 mod P, reduction to 2I-J, p=109=4 mod 5; q=7: a=-1 mod P, reduction to 2I-J, p=109=4 mod 7, matches ali.py: True (classes of index 2 found by ali.py: 2)
+  s=-1: c=0.087410245, rows orthogonal: True, q=3: a=-1 mod P, reduction to 2I-J, p=109=4 mod 3; q=5: a=-1 mod P, reduction to 2I-J, p=109=4 mod 5; q=7: a=-1 mod P, reduction to 2I-J, p=109=4 mod 7, matches ali.py: True (classes of index 2 found by ali.py: 2)
+p=113
+  s=+1: c=-0.103840588, rows orthogonal: True, q=109: a=-1 mod P, reduction to 2I-J, p=113=4 mod 109, matches ali.py: True (classes of index 2 found by ali.py: 2)
+  s=-1: c=0.085983445, rows orthogonal: True, q=109: a=-1 mod P, reduction to 2I-J, p=113=4 mod 109, matches ali.py: True (classes of index 2 found by ali.py: 2)

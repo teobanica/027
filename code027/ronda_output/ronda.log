@@ -1,0 +1,37 @@
+BH-16-4.txt: N=16 q=4, primes [2]
+50000 matrices screened, 0 affine, 4s
+100000 matrices screened, 0 affine, 8s
+150000 matrices screened, 0 affine, 12s
+200000 matrices screened, 0 affine, 16s
+250000 matrices screened, 0 affine, 21s
+300000 matrices screened, 0 affine, 25s
+350000 matrices screened, 0 affine, 29s
+400000 matrices screened, 0 affine, 33s
+450000 matrices screened, 0 affine, 37s
+500000 matrices screened, 0 affine, 40s
+550000 matrices screened, 0 affine, 44s
+600000 matrices screened, 0 affine, 48s
+650000 matrices screened, 0 affine, 52s
+700000 matrices screened, 0 affine, 56s
+750000 matrices screened, 0 affine, 60s
+800000 matrices screened, 0 affine, 64s
+850000 matrices screened, 0 affine, 68s
+900000 matrices screened, 0 affine, 72s
+950000 matrices screened, 0 affine, 76s
+1000000 matrices screened, 0 affine, 80s
+1050000 matrices screened, 0 affine, 85s
+1100000 matrices screened, 0 affine, 89s
+1150000 matrices screened, 0 affine, 93s
+1200000 matrices screened, 0 affine, 97s
+1250000 matrices screened, 0 affine, 101s
+1300000 matrices screened, 0 affine, 106s
+1350000 matrices screened, 0 affine, 110s
+1400000 matrices screened, 0 affine, 115s
+1450000 matrices screened, 0 affine, 119s
+1500000 matrices screened, 0 affine, 124s
+1550000 matrices screened, 0 affine, 128s
+1600000 matrices screened, 0 affine, 132s
+1650000 matrices screened, 0 affine, 136s
+1700000 matrices screened, 0 affine, 140s
+1750000 matrices screened, 0 affine, 144s
+total: 1786763 matrices screened, 0 affine, 147s

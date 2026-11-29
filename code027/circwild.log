@@ -1,0 +1,11 @@
+C_8: entries unimodular: True , Hadamard: True , z=pi'/pi with pi=1+sqrt(-2): True
+  valuations v_P(S) on the restricted quadruples, by type: [(('a=d or b=c', 7), 384), (('a=d or b=c', 8), 288), (('distinct', 6), 1680), (('other', 6), 112), (('other', 99), 672)]
+C_10: entries unimodular: True , Hadamard: True , numerically: True
+  residues of sigma=S/10 modulo P (0,1,w,w^2 = 0,1,2,3, None = not integral), by type: [(('a=d or b=c', 0), 1440), (('distinct', 1), 5040), (('other', 0), 1440), (('other', 1), 180)]
+C_7C: A Abar=B Bbar=C Cbar=1: True , Hadamard equations: True , f(2ReB)=f(2ReC)=0: True
+  f modulo 3: [1, 0, 0, 1, 0, 0, 1] , (u-1)^6 modulo 3: [1, 0, 0, 1, 0, 0, 1]
+  numerical embedding: A,B,C = -0.389003826976-0.921236138348i, 0.817281792388-0.576238207542i, 0.280434187110+0.959873255539i , Hadamard error 1.1e-14
+C_14: first row values 1,z,z^2 with z=-3/4-1/4 sqrt(-7), pattern [0, 0, 1, 2, 1, 2, 2, 1, 1, 0, 2, 0, 2, 2], Hadamard: True
+  residues of sigma=S/14 modulo the prime above 7, by type: [(('a=d or b=c', 5), 4368), (('distinct', 6), 24024), (('other', 0), 4368), (('other', 1), 182), (('other', 4), 182)]
+C_15: first row values 1,z,z^2 with z=-1/4+1/4 sqrt(-15), pattern [0, 0, 0, 0, 1, 2, 2, 0, 2, 1, 0, 0, 2, 0, 1], Hadamard: True
+  residues of sigma=S/15 modulo the prime above 5, by type: [(('a=d or b=c', 3), 5460), (('distinct', 4), 32760), (('other', 0), 5460), (('other', 1), 210), (('other', 2), 210)]

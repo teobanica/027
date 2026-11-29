@@ -1,0 +1,51 @@
+(1) the Berezin matrix L: unitarity, symmetry, and the defect as dim ker(L-1) - (2N-1)
+  F_2 (x)_q F_2, q=e^(0.7i)  N= 4  |LL*-1| = 4.2e-17  |L-L^t| = 0.0e+00  defect =   1  dim ker(L-1)-(2N-1) =   1  ok
+  F_2 (x)_q F_2, q=i         N= 4  |LL*-1| = 0.0e+00  |L-L^t| = 0.0e+00  defect =   1  dim ker(L-1)-(2N-1) =   1  ok
+  F_4                        N= 4  |LL*-1| = 1.7e-16  |L-L^t| = 1.2e-32  defect =   1  dim ker(L-1)-(2N-1) =   1  ok
+  F_5                        N= 5  |LL*-1| = 4.4e-16  |L-L^t| = 9.6e-17  defect =   0  dim ker(L-1)-(2N-1) =   0  ok
+  F_6                        N= 6  |LL*-1| = 7.3e-16  |L-L^t| = 5.6e-17  defect =   4  dim ker(L-1)-(2N-1) =   4  ok
+  F_7                        N= 7  |LL*-1| = 9.1e-16  |L-L^t| = 6.2e-17  defect =   0  dim ker(L-1)-(2N-1) =   0  ok
+  F_8                        N= 8  |LL*-1| = 7.4e-16  |L-L^t| = 2.8e-17  defect =   5  dim ker(L-1)-(2N-1) =   5  ok
+  F_9                        N= 9  |LL*-1| = 9.8e-16  |L-L^t| = 4.4e-17  defect =   4  dim ker(L-1)-(2N-1) =   4  ok
+  F_10                       N=10  |LL*-1| = 1.0e-15  |L-L^t| = 5.7e-17  defect =   8  dim ker(L-1)-(2N-1) =   8  ok
+  F_11                       N=11  |LL*-1| = 1.5e-15  |L-L^t| = 5.0e-17  defect =   0  dim ker(L-1)-(2N-1) =   0  ok
+  F_12                       N=12  |LL*-1| = 1.9e-15  |L-L^t| = 3.1e-17  defect =  17  dim ker(L-1)-(2N-1) =  17  ok
+  F_3 (x)_Q F_2, t=0.4       N= 6  |LL*-1| = 4.4e-16  |L-L^t| = 6.6e-17  defect =   4  dim ker(L-1)-(2N-1) =   4  ok
+  Haagerup                   N= 6  |LL*-1| = 2.3e-17  |L-L^t| = 0.0e+00  defect =   4  dim ker(L-1)-(2N-1) =   4  ok
+  Tao                        N= 6  |LL*-1| = 6.7e-16  |L-L^t| = 3.1e-17  defect =   0  dim ker(L-1)-(2N-1) =   0  ok
+  had12                      N=12  |LL*-1| = 1.7e-15  |L-L^t| = 0.0e+00  defect =  55  dim ker(L-1)-(2N-1) =  55  ok
+  had16_0                    N=16  |LL*-1| = 0.0e+00  |L-L^t| = 0.0e+00  defect = 105  dim ker(L-1)-(2N-1) = 105  ok
+  had16_1                    N=16  |LL*-1| = 0.0e+00  |L-L^t| = 0.0e+00  defect = 105  dim ker(L-1)-(2N-1) = 105  ok
+  had16_2                    N=16  |LL*-1| = 0.0e+00  |L-L^t| = 0.0e+00  defect = 105  dim ker(L-1)-(2N-1) = 105  ok
+  had16_3                    N=16  |LL*-1| = 0.0e+00  |L-L^t| = 0.0e+00  defect = 105  dim ker(L-1)-(2N-1) = 105  ok
+  had16_4                    N=16  |LL*-1| = 0.0e+00  |L-L^t| = 0.0e+00  defect = 105  dim ker(L-1)-(2N-1) = 105  ok
+  had20_0                    N=20  |LL*-1| = 6.7e-16  |L-L^t| = 0.0e+00  defect = 171  dim ker(L-1)-(2N-1) = 171  ok
+  had20_1                    N=20  |LL*-1| = 6.7e-16  |L-L^t| = 0.0e+00  defect = 171  dim ker(L-1)-(2N-1) = 171  ok
+  had20_2                    N=20  |LL*-1| = 6.7e-16  |L-L^t| = 0.0e+00  defect = 171  dim ker(L-1)-(2N-1) = 171  ok
+  walsh2                     N= 2  |LL*-1| = 0.0e+00  |L-L^t| = 0.0e+00  defect =   0  dim ker(L-1)-(2N-1) =   0  ok
+  walsh4                     N= 4  |LL*-1| = 0.0e+00  |L-L^t| = 0.0e+00  defect =   3  dim ker(L-1)-(2N-1) =   3  ok
+  walsh8                     N= 8  |LL*-1| = 0.0e+00  |L-L^t| = 0.0e+00  defect =  21  dim ker(L-1)-(2N-1) =  21  ok
+(2) Tr(L^r) = N^-r times the necklace of r rectangles, r = 1,2,3
+  F_4                        r=1: +4.000000+0.000000i vs +4.000000+0.000000i   r=2: +8.000000-0.000000i vs +8.000000+0.000000i   r=3: +4.000000-0.000000i vs +4.000000-0.000000i
+  Haagerup                   r=1: +6.000000+0.000000i vs +6.000000+0.000000i   r=2: +9.333333+0.000000i vs +9.333333+0.000000i   r=3: +14.888889+0.000000i vs +14.888889+0.000000i
+  Tao                        r=1: +6.000000+0.000000i vs +6.000000+0.000000i   r=2: +6.000000+0.000000i vs +6.000000+0.000000i   r=3: -9.000000+0.000000i vs -9.000000-0.000000i
+  F_2 (x)_q F_2, q=e^(0.7i)  r=1: +4.000000+0.000000i vs +4.000000+0.000000i   r=2: +12.679869+0.000000i vs +12.679869+0.000000i   r=3: +4.000000+0.000000i vs +4.000000+0.000000i
+(3) flux harmonics: R_k(F_n) = n^3 gcd(k,n), multiplicativity, and R_2 of F_2 (x)_q F_2
+  R_k(F_n) = n^3 gcd(k,n) for n <= 12, k <= 6: ok
+  n= 8: R_2(F_8) = 1024 = n^3 2,  R_2(F_4 (x) F_2) = 2048 = n^3 4
+  n=12: R_2(F_12) = 3456 = n^3 2,  R_2(F_6 (x) F_2) = 6912 = n^3 4
+  n=18: R_3(F_18) = 17496 = n^3 3,  R_3(F_6 (x) F_3) = 52488 = n^3 9
+  F_2 (x)_q F_2, q=e^(0.3i): R_2 = 244.821479,  192+64cos(2t) = 244.821479
+  F_2 (x)_q F_2, q=e^(0.7i): R_2 = 202.877897,  192+64cos(2t) = 202.877897
+  F_2 (x)_q F_2, q=e^(1.1i): R_2 = 154.335928,  192+64cos(2t) = 154.335928
+  F_6                        R_2 = 432.000  R_3 = 648.000
+  F_3 (x)_Q F_2, t=0.4       R_2 = 432.000  R_3 = 648.000
+  Haagerup                   R_2 = 336.000  R_3 = 216.000
+  Tao                        R_2 = 216.000  R_3 = 1296.000
+  q=e^(0.3i): equivalent to the version with conj(q): True, with -q: True
+  q=e^(0.7i): equivalent to the version with conj(q): True, with -q: True
+  q=e^(1.1i): equivalent to the version with conj(q): True, with -q: True
+  q=e^(1.4i): equivalent to the version with conj(q): True, with -q: True
+(4) Galois conjugation: q = e^(i pi/5) and its conjugate q^3, in F_2 (x)_q F_2
+  q = e^(1 i pi/5): defect = 1, dim ker(L-1)-7 = 1, dim P_2 = 3, R_2 = 211.777088
+  q = e^(3 i pi/5): defect = 1, dim ker(L-1)-7 = 1, dim P_2 = 3, R_2 = 140.222912

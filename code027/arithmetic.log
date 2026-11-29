@@ -1,0 +1,62 @@
+(1) Gauss sums, Tr(F_N) versus (1+i)(1+i^-N) sqrt(N)/2
+N= 1  Tr(F_N)=(1+0j)  |Tr|^2=1.0  agrees: True
+N= 2  Tr(F_N)=0j  |Tr|^2=0.0  agrees: True
+N= 3  Tr(F_N)=1.732050808j  |Tr|^2=3.0  agrees: True
+N= 4  Tr(F_N)=(2+2j)  |Tr|^2=8.0  agrees: True
+N= 5  Tr(F_N)=(2.236067977-0j)  |Tr|^2=5.0  agrees: True
+N= 6  Tr(F_N)=(-0+0j)  |Tr|^2=0.0  agrees: True
+N= 7  Tr(F_N)=2.645751311j  |Tr|^2=7.0  agrees: True
+N= 8  Tr(F_N)=(2.828427125+2.828427125j)  |Tr|^2=16.0  agrees: True
+N= 9  Tr(F_N)=(3+0j)  |Tr|^2=9.0  agrees: True
+N=10  Tr(F_N)=(-0+0j)  |Tr|^2=0.0  agrees: True
+N=11  Tr(F_N)=3.31662479j  |Tr|^2=11.0  agrees: True
+N=12  Tr(F_N)=(3.464101615+3.464101615j)  |Tr|^2=24.0  agrees: True
+N=13  Tr(F_N)=(3.605551275-0j)  |Tr|^2=13.0  agrees: True
+N=14  Tr(F_N)=(-0+0j)  |Tr|^2=0.0  agrees: True
+N=15  Tr(F_N)=3.872983346j  |Tr|^2=15.0  agrees: True
+N=16  Tr(F_N)=(4+4j)  |Tr|^2=32.0  agrees: True
+(2) Weil property: all s_m(H) Hadamard, so all conjugates of the eigenvalues have modulus sqrt(N)
+F_2       q= 2  Hadamard for all m: True  max | |lambda| - sqrt(N) | = 2.2e-16  Tr(H)=0j
+F_3       q= 3  Hadamard for all m: True  max | |lambda| - sqrt(N) | = 4.4e-16  Tr(H)=1.732050808j
+F_4       q= 4  Hadamard for all m: True  max | |lambda| - sqrt(N) | = 6.7e-16  Tr(H)=(2+2j)
+F_5       q= 5  Hadamard for all m: True  max | |lambda| - sqrt(N) | = 1.3e-15  Tr(H)=(2.236067977-0j)
+F_6       q= 6  Hadamard for all m: True  max | |lambda| - sqrt(N) | = 1.3e-15  Tr(H)=(-0+0j)
+F_7       q= 7  Hadamard for all m: True  max | |lambda| - sqrt(N) | = 4.0e-15  Tr(H)=2.645751311j
+F_8       q= 8  Hadamard for all m: True  max | |lambda| - sqrt(N) | = 2.7e-15  Tr(H)=(2.828427125+2.828427125j)
+F_9       q= 9  Hadamard for all m: True  max | |lambda| - sqrt(N) | = 4.9e-15  Tr(H)=(3+0j)
+F_10      q=10  Hadamard for all m: True  max | |lambda| - sqrt(N) | = 4.0e-15  Tr(H)=(-0+0j)
+F_11      q=11  Hadamard for all m: True  max | |lambda| - sqrt(N) | = 6.2e-15  Tr(H)=(-0+3.31662479j)
+F_12      q=12  Hadamard for all m: True  max | |lambda| - sqrt(N) | = 5.3e-15  Tr(H)=(3.464101615+3.464101615j)
+Haagerup  q= 4  Hadamard for all m: True  max | |lambda| - sqrt(N) | = 1.3e-15  Tr(H)=(-4+0j)
+Tao       q= 3  Hadamard for all m: True  max | |lambda| - sqrt(N) | = 1.3e-15  Tr(H)=(6+0j)
+(3) glued arrays, complex case: E<Ha,a> = Tr(H) and E|<Ha,a>|^2 = |Tr(H)|^2 + N^2 - N
+F_2       E<Ha,a>=0j  E|<Ha,a>|^2=2.0  formula=2.0  agrees: True  conjugate: True
+F_3       E<Ha,a>=1.732050808j  E|<Ha,a>|^2=9.0  formula=9.0  agrees: True  conjugate: True
+F_4       E<Ha,a>=(2+2j)  E|<Ha,a>|^2=20.0  formula=20.0  agrees: True  conjugate: True
+F_5       E<Ha,a>=(2.236067977-0j)  E|<Ha,a>|^2=25.0  formula=25.0  agrees: True  conjugate: True
+F_6       E<Ha,a>=0j  E|<Ha,a>|^2=30.0  formula=30.0  agrees: True  conjugate: True
+F_7       E<Ha,a>=2.645751311j  E|<Ha,a>|^2=49.0  formula=49.0  agrees: True  conjugate: True
+Haagerup  E<Ha,a>=(-4+0j)  E|<Ha,a>|^2=46.0  formula=46.0  agrees: True  conjugate: True
+Tao       E<Ha,a>=(6-0j)  E|<Ha,a>|^2=66.0  formula=66.0  agrees: True  conjugate: True
+(4) glued arrays, real case: E<Ha,a> = Tr(H) and E<Ha,a>^2 = Tr(H)^2 + Tr(H^2) + N^2 - 2N
+had12    Tr(H)=  12  Tr(H^2)= -120  E<Ha,a>^2=    144  agrees: True  conjugate: True
+had16_0  Tr(H)=  16  Tr(H^2)=  256  E<Ha,a>^2=    736  agrees: True  conjugate: True
+had16_1  Tr(H)=   8  Tr(H^2)=  256  E<Ha,a>^2=    544  agrees: True  conjugate: True
+had16_2  Tr(H)=   4  Tr(H^2)=  208  E<Ha,a>^2=    448  agrees: True  conjugate: True
+had16_3  Tr(H)=   2  Tr(H^2)=  148  E<Ha,a>^2=    376  agrees: True  conjugate: True
+had16_4  Tr(H)=   2  Tr(H^2)=  148  E<Ha,a>^2=    376  agrees: True  conjugate: True
+walsh2   Tr(H)=   0  Tr(H^2)=    4  E<Ha,a>^2=      4  agrees: True  conjugate: True
+walsh4   Tr(H)=   0  Tr(H^2)=   16  E<Ha,a>^2=     24  agrees: True  conjugate: True
+walsh8   Tr(H)=   0  Tr(H^2)=   64  E<Ha,a>^2=    112  agrees: True  conjugate: True
+(5) the trace is not an invariant of the equivalence: Tr(F_N D_b) = N, for b_k = w^(-k^2)
+N= 2  |Tr(F_N)|^2=0.0  Tr(F_N D_b)=(2+0j)
+N= 3  |Tr(F_N)|^2=3.0  Tr(F_N D_b)=(3-0j)
+N= 4  |Tr(F_N)|^2=8.0  Tr(F_N D_b)=(4+0j)
+N= 5  |Tr(F_N)|^2=5.0  Tr(F_N D_b)=(5-0j)
+N= 6  |Tr(F_N)|^2=0.0  Tr(F_N D_b)=(6+0j)
+N= 7  |Tr(F_N)|^2=7.0  Tr(F_N D_b)=(7+0j)
+N= 8  |Tr(F_N)|^2=16.0  Tr(F_N D_b)=(8+0j)
+N= 9  |Tr(F_N)|^2=9.0  Tr(F_N D_b)=(9+0j)
+N=10  |Tr(F_N)|^2=0.0  Tr(F_N D_b)=(10-0j)
+N=11  |Tr(F_N)|^2=11.0  Tr(F_N D_b)=(11+0j)
+N=12  |Tr(F_N)|^2=24.0  Tr(F_N D_b)=(12+0j)

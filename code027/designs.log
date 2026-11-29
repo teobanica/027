@@ -1,0 +1,5 @@
+quadratic residues   v= 7  Hadamard True  q=7: residues [6]/[5]/[4], affine with X=Y=-1: True
+quadratic residues   v=11  Hadamard True  q=11: residues [10]/[9]/[8], affine with X=Y=-1: True
+quadratic residues   v=19  Hadamard True  q=19: residues [18]/[17]/[16], affine with X=Y=-1: True
+quadratic residues   v=23  Hadamard True  q=23: residues [22]/[21]/[20], affine with X=Y=-1: True
+Singer               v=15  Hadamard True  q=3: residues [2]/[1]/[0], affine with X=Y=-1: True  q=5: residues [4]/[3]/[2], affine with X=Y=-1: True

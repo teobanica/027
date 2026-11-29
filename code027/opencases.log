@@ -1,0 +1,39 @@
+Part 1: matrices of the table reducing to J_N - 2I_N, and the specializations of the 2 families
+  H_9    exact Hadamard: True, N=9=4(5): True, entries modulo the prime above 5: [1, 4], equivalent to J-2I: True
+  BN_10  exact Hadamard: True, N=10=4(3): True, entries modulo the prime above 3: [1, 2], equivalent to J-2I: True
+  N_11   exact Hadamard: True, N=11=4(7): True, entries modulo the prime above 7: [1, 6], equivalent to J-2I: True
+  N_11'  exact Hadamard: True, N=11=4(7): True, entries modulo the prime above 7: [1, 6], equivalent to J-2I: True
+  R_7^1 in BH(7,6): True , modulo the prime above 3 (w=1) equivalent to J_7-2I_7: True
+  BN_6^i: entries [(-1+0j), -1j, 1j, (1+0j)], exact Hadamard: True, distance to the formula 1.1e-16
+  BN_6^q is Hadamard exactly on the grid points with Re q <= (sqrt3-1)/2: True, and arg i=1.5708 is inside, with Re i=0 < 0.3660
+Part 2: zeros of S on the quadruples of distinct indices
+  L_{8,30}  exact Hadamard: True, zeros of S for H and H^t: 384, 384 of 1680
+  K_{8,30}  exact Hadamard: True, zeros of S for H and H^t: 0, 0 of 1680
+  I_{8,12}  exact Hadamard: True, zeros of S for H and H^t: 0, 0 of 1680
+  BF_6      exact Hadamard: True, zeros of S for H and H^t: 96, 96 of 360
+  F_{8,2}   Hadamard identically: True, S identically 0 on 288, 48 of 1680 quadruples, for H and H^t
+  F_{8,4}   Hadamard identically: True, S identically 0 on 576, 96 of 1680 quadruples, for H and H^t
+  K_{8,2}   Hadamard identically: True, S identically 0 on 384, 384 of 1680 quadruples, for H and H^t
+  M_{8,1}   Hadamard identically: True, S identically 0 on 384, 384 of 1680 quadruples, for H and H^t
+  P^1_24    S mod 8 on 300 random triples a,b,c and all d: [0], sum over d of S^2: [576], a zero at rows [0, 2, 4, 18]
+  P^1_32    S mod 8 on 300 random triples a,b,c and all d: [0], sum over d of S^2: [1024], a zero at rows [1, 6, 11, 31]
+  P^1_48    S mod 8 on 300 random triples a,b,c and all d: [0], sum over d of S^2: [2304], a zero at rows [0, 2, 29, 38]
+  P^1_104   S mod 8 on 300 random triples a,b,c and all d: [0], sum over d of S^2: [10816], a zero at rows [3, 35, 53, 100]
+  P^1_104^t S mod 8 on 300 random triples a,b,c and all d: [0], sum over d of S^2: [10816], a zero at rows [7, 8, 12, 59]
+  real N=0(8): 64(N-3) > N^2 for N=8,...,56: True, fails at N=64: False
+Part 3: condition C1, |S|^2 = N^2 modulo P on the quadruples of distinct indices
+  I_{8,12}  H  : primes of the first 8 norms [2], primes where C1 holds: [2]
+  I_{8,12}  H^t: primes of the first 8 norms [2], primes where C1 holds: [2]
+  K_{8,30}  H  : primes of the first 8 norms [5], primes where C1 holds: []
+  K_{8,30}  H^t: primes of the first 8 norms [5], primes where C1 holds: []
+Part 4: residue sweeps of the affine test over F_q, at the primes not dividing N
+  check: J_8+(3-1)I_8 over F_7: X,Y=4,2, X=-lambda: True, X+Y=N-2 and XY=1: True
+  check: J_8+(5-1)I_8 over F_7: X,Y=2,4, X=-lambda: True, X+Y=N-2 and XY=1: True
+  F_3   affine members: F_{8,2} 0, K_{8,2} 0; R_7^q: 4 affine residues, X+Y=N-2 and XY=1 on all: True
+  F_5   affine members: F_{8,2} 0, K_{8,2} 0; R_7^q: 0 affine residues, X+Y=N-2 and XY=1 on all: True
+  F_7   affine members: F_{8,2} 0, K_{8,2} 0; R_7^q: 0 affine residues, X+Y=N-2 and XY=1 on all: True
+  F_11  affine members: F_{8,2} 0, K_{8,2} 0; R_7^q: 0 affine residues, X+Y=N-2 and XY=1 on all: True
+  F_13  affine members: F_{8,2} 0, K_{8,2} 0; R_7^q: 0 affine residues, X+Y=N-2 and XY=1 on all: True
+  F_9   affine members: F_{8,2} 0, K_{8,2} 0; R_7^q: 4 affine residues, X+Y=N-2 and XY=1 on all: True
+  F_25  affine members: F_{8,2} 0, K_{8,2} 0; R_7^q: 0 affine residues, X+Y=N-2 and XY=1 on all: True
+total time 3s

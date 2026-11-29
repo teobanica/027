@@ -1,0 +1,28 @@
+(1) real Hadamard matrices
+  had12    N=12  defect =   55   (N-1)(N-2)/2 = 55
+  had16_0  N=16  defect =  105   (N-1)(N-2)/2 = 105
+  had16_1  N=16  defect =  105   (N-1)(N-2)/2 = 105
+  had16_2  N=16  defect =  105   (N-1)(N-2)/2 = 105
+  had16_3  N=16  defect =  105   (N-1)(N-2)/2 = 105
+  had16_4  N=16  defect =  105   (N-1)(N-2)/2 = 105
+  had20_0  N=20  defect =  171   (N-1)(N-2)/2 = 171
+  had20_1  N=20  defect =  171   (N-1)(N-2)/2 = 171
+  had20_2  N=20  defect =  171   (N-1)(N-2)/2 = 171
+  walsh2   N= 2  defect =    0   (N-1)(N-2)/2 = 0
+  walsh4   N= 4  defect =    3   (N-1)(N-2)/2 = 3
+  walsh8   N= 8  defect =   21   (N-1)(N-2)/2 = 21
+(2) complex examples
+  F_2 (x)_q F_2, q=1         N= 4  defect = 3
+  F_2 (x)_q F_2, q=e^(0.7i)  N= 4  defect = 1
+  F_2 (x)_q F_2, q=i         N= 4  defect = 1
+  F_5                        N= 5  defect = 0
+  F_6                        N= 6  defect = 4
+  F_7                        N= 7  defect = 0
+  F_8                        N= 8  defect = 5
+  F_9                        N= 9  defect = 4
+  F_10                       N=10  defect = 8
+  F_11                       N=11  defect = 0
+  F_12                       N=12  defect = 17
+  F_3 (x)_Q F_2, t=0.4       N= 6  defect = 4
+  Haagerup                   N= 6  defect = 4
+  Tao                        N= 6  defect = 0

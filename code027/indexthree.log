@@ -1,0 +1,86 @@
+p=7 class 1 (dim P_2 2): f=[43, -45, -96, 64, 18, -12, 1], irreducible: True, u_j roots of f: True, cyclic: True, x_j conj(x_j)=1: True, rows orthogonal: True, numerical error 0e+00 (1s)
+   q=3: root -2 of multiplicity 6/6, with u_1, u_2 = -2 for 6, 6 of them, all u_j=-2 at a prime above q: True, precision margin 76
+   u_0 is the unique root of f in [0.560868374219,0.560868374221], Im(x_0) < 0, and the class is the solution c^(2) of Bjorck and Haagerup, with error 3e-16
+p=7 class 2 (dim P_2 7): f=[-1, -2, 1, 1], irreducible: True, u_j roots of f: True, cyclic: True, x_j conj(x_j)=1: True, rows orthogonal: True, numerical error 0e+00 (0s)
+   q=3: no root -2
+   u_0 is the unique root of f in [-1.801937735806,-1.801937735804], Im(x_0) < 0, and the class is the solution c^(1) of Bjorck and Haagerup, with error 5e-16
+   no reduction to 2I-J; f(2-p) = 7 13, 2-p is a simple root of f modulo [13], and the other prime divisors are [7]
+p=13 class 1 (dim P_2 2): f=[-79, 159, 58, -108, -18, 14, 1], irreducible: True, u_j roots of f: True, cyclic: True, x_j conj(x_j)=1: True, rows orthogonal: True, numerical error 0e+00 (1s)
+   q=3: root -2 of multiplicity 3/6, with u_1, u_2 = -2 for 3, 3 of them, all u_j=-2 at a prime above q: True, precision margin 86
+   u_0 is the unique root of f in [0.493738805247,0.493738805249], Im(x_0) > 0, and the class is the solution c^(2) of Bjorck and Haagerup, with error 7e-16
+p=13 class 2 (dim P_2 2): f=[-31, -12, 45, 25], irreducible: True, u_j roots of f: True, cyclic: True, x_j conj(x_j)=1: True, rows orthogonal: True, numerical error 0e+00 (0s)
+   q=3: root -2 of multiplicity 3/3, with u_1, u_2 = -2 for 3, 3 of them, all u_j=-2 at a prime above q: True, precision margin 86
+   u_0 is the unique root of f in [-1.626321712385,-1.626321712383], Im(x_0) < 0, and the class is the solution c^(1) of Bjorck and Haagerup, with error 4e-16
+p=19 class 1 (dim P_2 2): f=[343, -448, -99, 121], irreducible: True, u_j roots of f: True, cyclic: True, x_j conj(x_j)=1: True, rows orthogonal: True, numerical error 0e+00 (0s)
+   q=3: no root -2; q=5: root -2 of multiplicity 3/3, with u_1, u_2 = -2 for 3, 3 of them, all u_j=-2 at a prime above q: True, precision margin 87
+   u_0 is the unique root of f in [0.756030145257,0.756030145259], Im(x_0) < 0, and the class is the solution c^(1) of Bjorck and Haagerup, with error 3e-16
+p=19 class 2 (dim P_2 2): f=[11, -1325, -942, 894, 116, -84, 7], irreducible: True, u_j roots of f: True, cyclic: True, x_j conj(x_j)=1: True, rows orthogonal: True, numerical error 0e+00 (1s)
+   q=3: root -2 of multiplicity 3/6, with u_1, u_2 = -2 for 3, 3 of them, all u_j=-2 at a prime above q: True, precision margin 89; q=5: no root -2
+   u_0 is the unique root of f in [-0.854755307722,-0.854755307720], Im(x_0) < 0, and the class is the solution c^(2) of Bjorck and Haagerup, with error 3e-16
+p=31 class 1 (dim P_2 2): f=[2062, -4419, -1831, 2409, 201, -158, 8], irreducible: True, u_j roots of f: True, cyclic: True, x_j conj(x_j)=1: True, rows orthogonal: True, numerical error 0e+00 (1s)
+   q=3: root -2 of multiplicity 3/6, with u_1, u_2 = -2 for 3, 3 of them, all u_j=-2 at a prime above q: True, precision margin 86
+   u_0 is the unique root of f in [0.434206849313,0.434206849315], Im(x_0) > 0, and the class is the solution c^(2) of Bjorck and Haagerup, with error 4e-16
+p=31 class 2 (dim P_2 2): f=[-157, -834, -48, 256], irreducible: True, u_j roots of f: True, cyclic: True, x_j conj(x_j)=1: True, rows orthogonal: True, numerical error 0e+00 (0s)
+   q=3: root -2 of multiplicity 3/3, with u_1, u_2 = -2 for 3, 3 of them, all u_j=-2 at a prime above q: True, precision margin 83
+   u_0 is the unique root of f in [-1.604602181205,-1.604602181203], Im(x_0) > 0, and the class is the solution c^(1) of Bjorck and Haagerup, with error 7e-16
+p=37 class 1 (dim P_2 2): f=[1777, 3179, -468, -1242, -80, 90, 11], irreducible: True, u_j roots of f: True, cyclic: True, x_j conj(x_j)=1: True, rows orthogonal: True, numerical error 0e+00 (1s)
+   q=3: root -2 of multiplicity 3/6, with u_1, u_2 = -2 for 3, 3 of them, all u_j=-2 at a prime above q: True, precision margin 89; q=11: no root -2
+   u_0 is the unique root of f in [-0.581371431451,-0.581371431449], Im(x_0) > 0, and the class is the solution c^(2) of Bjorck and Haagerup, with error 2e-16
+p=37 class 2 (dim P_2 2): f=[-467, -3610, 2397, 2209], irreducible: True, u_j roots of f: True, cyclic: True, x_j conj(x_j)=1: True, rows orthogonal: True, numerical error 0e+00 (0s)
+   q=3: no root -2; q=11: root -2 of multiplicity 3/3, with u_1, u_2 = -2 for 3, 3 of them, all u_j=-2 at a prime above q: True, precision margin 84
+   u_0 is the unique root of f in [-1.890424359653,-1.890424359651], Im(x_0) > 0, and the class is the solution c^(1) of Bjorck and Haagerup, with error 2e-16
+p=43 class 1 (dim P_2 2): f=[-2326, 6591, 243, -2785, -165, 162, 8], irreducible: True, u_j roots of f: True, cyclic: True, x_j conj(x_j)=1: True, rows orthogonal: True, numerical error 0e+00 (1s)
+   q=3: root -2 of multiplicity 6/6, with u_1, u_2 = -2 for 6, 6 of them, all u_j=-2 at a prime above q: True, precision margin 76; q=13: no root -2
+   u_0 is the unique root of f in [-1.960779814542,-1.960779814540], Im(x_0) < 0, and the class is the solution c^(2) of Bjorck and Haagerup, with error 4e-16
+p=43 class 2 (dim P_2 2): f=[-1441, -2246, 736, 1024], irreducible: True, u_j roots of f: True, cyclic: True, x_j conj(x_j)=1: True, rows orthogonal: True, numerical error 0e+00 (0s)
+   q=3: no root -2; q=13: root -2 of multiplicity 3/3, with u_1, u_2 = -2 for 3, 3 of them, all u_j=-2 at a prime above q: True, precision margin 87
+   u_0 is the unique root of f in [-1.548345878594,-1.548345878592], Im(x_0) > 0, and the class is the solution c^(1) of Bjorck and Haagerup, with error 7e-16
+p=61 class 1 (dim P_2 2): f=[6109, -9177, -1720, 4034, 180, -158, 3], irreducible: True, u_j roots of f: True, cyclic: True, x_j conj(x_j)=1: True, rows orthogonal: True, numerical error 0e+00 (1s)
+   q=3: via z=1/(u-0), root -2 of multiplicity 4/6, with u_1, u_2 = -2 for 2, 2 of them, all u_j=-2 at a prime above q: False, precision margin 70; q=19: no root -2
+   u_0 is the unique root of f in [1.287290135666,1.287290135668], Im(x_0) > 0, and the class is the solution c^(2) of Bjorck and Haagerup, with error 1e-15
+   no reduction to 2I-J; f(2-p) = 3^4 61^2 799091, 2-p is a simple root of f modulo [799091], and the other prime divisors are [3, 61]
+p=61 class 2 (dim P_2 2): f=[-30843, -51366, 917, 17161], irreducible: True, u_j roots of f: True, cyclic: True, x_j conj(x_j)=1: True, rows orthogonal: True, numerical error 0e+00 (0s)
+   q=3: root -2 of multiplicity 1/3, with u_1, u_2 = -2 for 0, 0 of them, all u_j=-2 at a prime above q: False, precision margin 87; q=19: root -2 of multiplicity 3/3, with u_1, u_2 = -2 for 3, 3 of them, all u_j=-2 at a prime above q: True, precision margin 87
+   u_0 is the unique root of f in [1.951843516177,1.951843516179], Im(x_0) < 0, and the class is the solution c^(1) of Bjorck and Haagerup, with error 1e-15
+p=67 class 1 (dim P_2 2): f=[-20115, 30597, 2674, -12458, -504, 476, 5], irreducible: True, u_j roots of f: True, cyclic: True, x_j conj(x_j)=1: True, rows orthogonal: True, numerical error 0e+00 (1s)
+   q=3: root -2 of multiplicity 3/6, with u_1, u_2 = -2 for 3, 3 of them, all u_j=-2 at a prime above q: True, precision margin 83; q=7: no root -2
+   u_0 is the unique root of f in [-1.917846060474,-1.917846060472], Im(x_0) > 0, and the class is the solution c^(2) of Bjorck and Haagerup, with error 9e-16
+p=67 class 2 (dim P_2 2): f=[-5521, -7564, 901, 2809], irreducible: True, u_j roots of f: True, cyclic: True, x_j conj(x_j)=1: True, rows orthogonal: True, numerical error 0e+00 (0s)
+   q=3: root -2 of multiplicity 1/3, with u_1, u_2 = -2 for 0, 0 of them, all u_j=-2 at a prime above q: False, precision margin 89; q=7: root -2 of multiplicity 3/3, with u_1, u_2 = -2 for 3, 3 of them, all u_j=-2 at a prime above q: True, precision margin 90
+   u_0 is the unique root of f in [-0.913829496676,-0.913829496674], Im(x_0) < 0, and the class is the solution c^(1) of Bjorck and Haagerup, with error 9e-16
+p=73 class 1 (dim P_2 2): f=[21511, -53291, -11478, 23420, 890, -762, 27], irreducible: True, u_j roots of f: True, cyclic: True, x_j conj(x_j)=1: True, rows orthogonal: True, numerical error 0e+00 (1s)
+   q=3: via z=1/(u-0), root -2 of multiplicity 3/6, with u_1, u_2 = -2 for 3, 3 of them, all u_j=-2 at a prime above q: True, precision margin 80; q=23: no root -2
+   u_0 is the unique root of f in [-1.564302560802,-1.564302560800], Im(x_0) < 0, and the class is the solution c^(2) of Bjorck and Haagerup, with error 1e-15
+p=73 class 2 (dim P_2 2): f=[-2771, -12816, -819, 3969], irreducible: True, u_j roots of f: True, cyclic: True, x_j conj(x_j)=1: True, rows orthogonal: True, numerical error 0e+00 (0s)
+   q=3: no root -2; q=23: root -2 of multiplicity 3/3, with u_1, u_2 = -2 for 3, 3 of them, all u_j=-2 at a prime above q: True, precision margin 87
+   u_0 is the unique root of f in [-1.568519715794,-1.568519715792], Im(x_0) < 0, and the class is the solution c^(1) of Bjorck and Haagerup, with error 2e-15
+p=79 class 1 (dim P_2 2): f=[24107, -106352, 36349, 49729], irreducible: True, u_j roots of f: True, cyclic: True, x_j conj(x_j)=1: True, rows orthogonal: True, numerical error 0e+00 (0s)
+   q=3: no root -2; q=5: root -2 of multiplicity 3/3, with u_1, u_2 = -2 for 3, 3 of them, all u_j=-2 at a prime above q: True, precision margin 84
+   u_0 is the unique root of f in [0.257250405832,0.257250405834], Im(x_0) > 0, and the class is the solution c^(1) of Bjorck and Haagerup, with error 2e-16
+p=79 class 2 (dim P_2 2): f=[27509, 35025, -5802, -11458, -384, 456, 41], irreducible: True, u_j roots of f: True, cyclic: True, x_j conj(x_j)=1: True, rows orthogonal: True, numerical error 0e+00 (1s)
+   q=3: root -2 of multiplicity 6/6, with u_1, u_2 = -2 for 6, 6 of them, all u_j=-2 at a prime above q: True, precision margin 76; q=5: no root -2
+   u_0 is the unique root of f in [-1.752206280595,-1.752206280593], Im(x_0) < 0, and the class is the solution c^(2) of Bjorck and Haagerup, with error 2e-16
+p=97 class 1 (dim P_2 2): f=[-54017, -143499, -34002, 62632, 1830, -1530, 79], irreducible: True, u_j roots of f: True, cyclic: True, x_j conj(x_j)=1: True, rows orthogonal: True, numerical error 0e+00 (2s)
+   q=3: root -2 of multiplicity 6/6, with u_1, u_2 = -2 for 6, 6 of them, all u_j=-2 at a prime above q: True, precision margin 76; q=31: no root -2
+   u_0 is the unique root of f in [-0.476547218638,-0.476547218636], Im(x_0) < 0, and the class is the solution c^(2) of Bjorck and Haagerup, with error 4e-16
+p=97 class 2 (dim P_2 2): f=[333533, -393260, -60323, 113569], irreducible: True, u_j roots of f: True, cyclic: True, x_j conj(x_j)=1: True, rows orthogonal: True, numerical error 0e+00 (0s)
+   q=3: no root -2; q=31: root -2 of multiplicity 3/3, with u_1, u_2 = -2 for 3, 3 of them, all u_j=-2 at a prime above q: True, precision margin 87
+   u_0 is the unique root of f in [0.964582206537,0.964582206539], Im(x_0) < 0, and the class is the solution c^(1) of Bjorck and Haagerup, with error 6e-16
+p=103 class 1 (dim P_2 2): f=[19251, -155397, -30268, 65636, 1806, -1556, 61], irreducible: True, u_j roots of f: True, cyclic: True, x_j conj(x_j)=1: True, rows orthogonal: True, numerical error 0e+00 (2s)
+   q=3: root -2 of multiplicity 3/6, with u_1, u_2 = -2 for 3, 3 of them, all u_j=-2 at a prime above q: True, precision margin 83; q=11: no root -2
+   u_0 is the unique root of f in [-1.447779560057,-1.447779560055], Im(x_0) < 0, and the class is the solution c^(2) of Bjorck and Haagerup, with error 1e-15
+p=103 class 2 (dim P_2 2): f=[7031, -53446, -5207, 16129], irreducible: True, u_j roots of f: True, cyclic: True, x_j conj(x_j)=1: True, rows orthogonal: True, numerical error 0e+00 (0s)
+   q=3: root -2 of multiplicity 1/3, with u_1, u_2 = -2 for 0, 0 of them, all u_j=-2 at a prime above q: False, precision margin 89; q=11: root -2 of multiplicity 3/3, with u_1, u_2 = -2 for 3, 3 of them, all u_j=-2 at a prime above q: True, precision margin 87
+   u_0 is the unique root of f in [-1.733620026090,-1.733620026088], Im(x_0) < 0, and the class is the solution c^(1) of Bjorck and Haagerup, with error 1e-15
+p=109 class 1 (dim P_2 2): f=[99446, -143885, -11793, 55713, 1439, -1356, 4], irreducible: True, u_j roots of f: True, cyclic: True, x_j conj(x_j)=1: True, rows orthogonal: True, numerical error 0e+00 (1s)
+   q=3: root -2 of multiplicity 3/6, with u_1, u_2 = -2 for 3, 3 of them, all u_j=-2 at a prime above q: True, precision margin 89; q=5: no root -2; q=7: no root -2
+   u_0 is the unique root of f in [0.950298520543,0.950298520545], Im(x_0) < 0, and the class is the solution c^(2) of Bjorck and Haagerup, with error 6e-16
+p=109 class 2 (dim P_2 2): f=[-92342, -133333, 5136, 45796], irreducible: True, u_j roots of f: True, cyclic: True, x_j conj(x_j)=1: True, rows orthogonal: True, numerical error 0e+00 (0s)
+   q=3: no root -2; q=5: root -2 of multiplicity 3/3, with u_1, u_2 = -2 for 3, 3 of them, all u_j=-2 at a prime above q: True, precision margin 87; q=7: root -2 of multiplicity 3/3, with u_1, u_2 = -2 for 3, 3 of them, all u_j=-2 at a prime above q: True, precision margin 87
+   u_0 is the unique root of f in [1.933290960590,1.933290960592], Im(x_0) > 0, and the class is the solution c^(1) of Bjorck and Haagerup, with error 7e-16
+p=127 class 1 (dim P_2 2): f=[80050, 165107, -19281, -53313, -1169, 1326, 80], irreducible: True, u_j roots of f: True, cyclic: True, x_j conj(x_j)=1: True, rows orthogonal: True, numerical error 0e+00 (2s)
+   q=3: root -2 of multiplicity 3/6, with u_1, u_2 = -2 for 3, 3 of them, all u_j=-2 at a prime above q: True, precision margin 89; q=41: no root -2
+   u_0 is the unique root of f in [-1.816582005571,-1.816582005569], Im(x_0) < 0, and the class is the solution c^(2) of Bjorck and Haagerup, with error 7e-16
+p=127 class 2 (dim P_2 2): f=[23119, -205684, 44676, 85264], irreducible: True, u_j roots of f: True, cyclic: True, x_j conj(x_j)=1: True, rows orthogonal: True, numerical error 0e+00 (0s)
+   q=3: no root -2; q=41: root -2 of multiplicity 3/3, with u_1, u_2 = -2 for 3, 3 of them, all u_j=-2 at a prime above q: True, precision margin 87
+   u_0 is the unique root of f in [1.242235601058,1.242235601060], Im(x_0) < 0, and the class is the solution c^(1) of Bjorck and Haagerup, with error 7e-16

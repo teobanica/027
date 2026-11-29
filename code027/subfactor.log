@@ -1,0 +1,36 @@
+had12: N=12 r=10 dim P2=2 dim P3=5 components=2 sizes=[132, 12]
+   Tr(T2^m), m=2..6: 3.851852 2.342936 2.063507 2.011760 2.002178   N^-6 S_K44 = 3.851852
+   spectrum of T2: 1^2, 0.185185^54
+   exact: Tr(T2^2) = 104/27, Tr(T2^3) = 1708/729, component sizes for the transpose [132, 12], dim P3 = 5 exactly, block sizes 1320 132^3 12
+had16_0: N=16 r=4 dim P2=16 dim P3=256 components=16 sizes=[16, 16, 16, 16, 16, 16, 16, 16, 16, 16, 16, 16, 16, 16, 16, 16]
+   Tr(T2^m), m=2..6: 16.000000 16.000000 16.000000 16.000000 16.000000   N^-6 S_K44 = 16.000000   7+9*2^(4-r) = 16.000000
+   spectrum of T2: 1^16
+   exact: Tr(T2^2) = 16, Tr(T2^3) = 16, component sizes for the transpose [16, 16, 16, 16, 16, 16, 16, 16, 16, 16, 16, 16, 16, 16, 16, 16], dim P3 = 256 exactly, block sizes 16^256
+had16_1: N=16 r=5 dim P2=7 dim P3=58 components=7 sizes=[64, 64, 64, 16, 16, 16, 16]
+   Tr(T2^m), m=2..6: 11.500000 9.250000 8.125000 7.562500 7.281250   N^-6 S_K44 = 11.500000   7+9*2^(4-r) = 11.500000
+   spectrum of T2: 1^7, 0.5^18
+   exact: Tr(T2^2) = 23/2, Tr(T2^3) = 37/4, component sizes for the transpose [64, 64, 64, 16, 16, 16, 16], dim P3 = 58 exactly, block sizes 256^6 64^36 16^16
+had16_2: N=16 r=6 dim P2=4 dim P3=21 components=4 sizes=[128, 96, 16, 16]
+   Tr(T2^m), m=2..6: 9.250000 6.625000 5.453125 4.867187 4.547852   N^-6 S_K44 = 9.250000   7+9*2^(4-r) = 9.250000
+   spectrum of T2: 1^4, 0.75^2, 0.5^12, 0.25^18
+   exact: Tr(T2^2) = 37/4, Tr(T2^3) = 53/8, component sizes for the transpose [128, 96, 16, 16], dim P3 = 21 exactly, block sizes 768^3 192^2 128^6 96^6 16^4
+had16_3: N=16 r=7 dim P2=3 dim P3=11 components=3 sizes=[128, 112, 16]
+   Tr(T2^m), m=2..6: 8.125000 5.500000 4.433594 3.900391 3.590210   N^-6 S_K44 = 8.125000   7+9*2^(4-r) = 8.125000
+   spectrum of T2: 1^3, 0.676777^6, 0.323223^6, 0.25^28
+   exact: Tr(T2^2) = 65/8, Tr(T2^3) = 11/2, component sizes for the transpose [224, 16, 16], dim P3 = 11 exactly, block sizes 896^3 672 128^3 112^3 16
+had16_4: N=16 r=7 dim P2=3 dim P3=11 components=3 sizes=[224, 16, 16]
+   Tr(T2^m), m=2..6: 8.125000 5.500000 4.433594 3.900391 3.590210   N^-6 S_K44 = 8.125000   7+9*2^(4-r) = 8.125000
+   spectrum of T2: 1^3, 0.676777^6, 0.323223^6, 0.25^28
+   exact: Tr(T2^2) = 65/8, Tr(T2^3) = 11/2, component sizes for the transpose [128, 112, 16], dim P3 = 11 exactly, block sizes 2688 224^6 16^4
+had20_0: N=20 r=18 dim P2=2 dim P3=5 components=2 sizes=[380, 20]
+   Tr(T2^m), m=2..6: 5.553920 2.952243 2.290197 2.093437 2.030964   N^-6 S_K44 = 5.553920
+   spectrum of T2: 1^2, 0.392^2, 0.328^18, 0.2^20, 0.072^98, 0.008^32
+   exact: Tr(T2^2) = 17356/3125, Tr(T2^3) = 230644/78125, component sizes for the transpose [380, 20]
+had20_1: N=20 r=18 dim P2=2 dim P3=5 components=2 sizes=[380, 20]
+   Tr(T2^m), m=2..6: 5.553920 2.857871 2.228792 2.064756 2.019090   N^-6 S_K44 = 5.553920
+   spectrum of T2: 1^2, 0.392^1, 0.299939^15, 0.264^10, 0.2^15, 0.136^30, 0.072^34, 0.036061^15, 0.008^50
+   exact: Tr(T2^2) = 17356/3125, Tr(T2^3) = 1116356/390625, component sizes for the transpose [380, 20]
+had20_2: N=20 r=18 dim P2=2 dim P3=5 components=2 sizes=[380, 20]
+   Tr(T2^m), m=2..6: 5.553920 2.804787 2.196014 2.050269 2.013402   N^-6 S_K44 = 5.553920
+   spectrum of T2: 1^2, 0.291881^18, 0.2^18, 0.181167^20, 0.16834^18, 0.072^20, 0.034087^20, 0.019673^18, 0.000746^20, 0.000106^18
+   exact: Tr(T2^2) = 17356/3125, Tr(T2^3) = 219124/78125, component sizes for the transpose [380, 20]

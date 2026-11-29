@@ -1,0 +1,14 @@
+2000 random parameters, both formulas: Hadamard up to 1.2e-12
+A(z) at z = 1: Hadamard up to 0.0e+00, 10 decompositions into Hadamard 2x2 blocks
+A(z) at z = (0.7648+0.6442j): Hadamard up to 8.9e-16, 6 decompositions into Hadamard 2x2 blocks
+A(z) at z = (-0.5048+0.8632j): Hadamard up to 2.9e-16, 6 decompositions into Hadamard 2x2 blocks
+curve at s = 0.0000: Hadamard up to 2.2e-16, distance of the Haagerup invariants to the 4th roots 4.4e-16, closest A(e^{iu}) at u = -0.0000, moment distance 5.6e-17
+curve at s = 0.5236: Hadamard up to 6.4e-16, distance of the Haagerup invariants to the 4th roots 5.2e-01, closest A(e^{iu}) at u = 2.0944, moment distance 1.5e-08
+curve at s = 1.0472: Hadamard up to 8.9e-16, distance of the Haagerup invariants to the 4th roots 5.2e-01, closest A(e^{iu}) at u = 2.0944, moment distance 1.5e-08
+curve at s = 1.5708: Hadamard up to 2.2e-16, distance of the Haagerup invariants to the 4th roots 1.9e-16, closest A(e^{iu}) at u = 1.5708, moment distance 3.5e-18
+radius 1e-02 around the BH(6,4) point: Haagerup moments move by 2.2e-02
+radius 1e-03 around the BH(6,4) point: Haagerup moments move by 1.7e-04
+radius 1e-04 around the BH(6,4) point: Haagerup moments move by 5.4e-06
+BH(6,4) point: c_2, c_3, c_4 = 2 5 14
+random parameters (2.103, 2.027, 3.056): c_2, c_3, c_4 = 2 5 14
+random parameters (3.007, 2.094, 1.097): c_2, c_3, c_4 = 2 5 14
