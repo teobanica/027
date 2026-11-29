@@ -1,0 +1,26 @@
+{
+  "title": "Spin model unification of Hadamard matrix invariants",
+  "description": "<p>We unify the 5 types of invariants of the complex Hadamard matrices: the algebraic invariants, coming from spin models, subfactors, planar algebras and quantum permutation groups, the analytic invariants, coming from the glow of the Ising arrays and of the planar rotators, the geometric invariants, such as the defect, the combinatorial invariants, coming from the quantum isomorphisms and the closed diagrams in spiders, and the arithmetic invariants, such as the trace, which live on the conjugacy class. The first 4 types are explicit functions of a single complete invariant, the partition function of the Jones spin model of the matrix on bicolored graphs, and the arithmetic invariants come from the same model on directed graphs. The meeting point of the algebraic and analytic invariants is the Jones transfer matrix <i>T</i><sub>2</sub>, whose top eigenspace is seen by the subfactor, while its traces twisted by a crossing, and squared, appear in the complex and real glow, at orders 8 and 16. We also extend the Temperley-Lieb results of Bisch and Nicoara to the generic Karlsson matrices, to the matrices having an affine profile at some prime, and to many circulant matrices, including the Bj&ouml;rck matrices of simple index 2 at all the primes <i>p</i> &ge; 7.</p>",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "creators": [
+    {
+      "name": "Banica, Teodor",
+      "affiliation": "CY Cergy Paris Université",
+      "orcid": "0000-0003-4680-0364"
+    },
+    {
+      "name": "Opus"
+    }
+  ],
+  "keywords": [
+    "Hadamard matrix",
+    "spin model",
+    "subfactor",
+    "planar algebra",
+    "quantum permutation group",
+    "glow",
+    "defect",
+    "quantum isomorphism"
+  ]
+}
